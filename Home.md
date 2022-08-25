@@ -18,7 +18,7 @@
 > > * test: テスト関連
 > > * chore: ビルド、補助ツール、ライブラリ関連
 > > * コミットメッセージの末尾には#issue番号を付与する
-> > * ``git commit -m "コミットメッセージ #issue番号"``
+> > * ``git commit -m "prefix: コミットメッセージ #issue番号"``
 
 **4. pushする**
 
@@ -28,7 +28,7 @@
 > merge時には、リモートの作業ブランチは削除する
 
 **6. ローカルでpullする**
-> * ``git ch main → git pull``
+> * ``git checkout main → git pull``
 
 **7. ローカルで作業ブランチを削除する**
 
