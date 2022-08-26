@@ -1,3 +1,25 @@
+## ローカルで作業環境を整える
+**1. リポジトリをクローンする**
+```
+$ git clone https://github.com/morning-study-party/hatsunetsu-kun.git
+```
+
+**2. gemをインストールする**
+```
+$ bundle install
+```
+
+**3. webpackerの追加**
+```
+rails webpacker:install
+```
+
+**4. DBのセットアップ**
+```
+$ bundle exec rails db:setup
+$ bundle exec rails server
+```
+
 ## 開発手順
 **1. issueを作成する**
 
