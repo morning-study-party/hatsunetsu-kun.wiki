@@ -55,3 +55,5 @@ $ bundle exec rails server
 **7. ローカルで作業ブランチを削除する**
 
 > * git branch -d 作業ブランチ名
+
+## テーブル設計について
